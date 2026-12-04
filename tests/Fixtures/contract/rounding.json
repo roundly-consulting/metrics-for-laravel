@@ -1,0 +1,5708 @@
+{
+    "round": [
+        {
+            "value": 0.285,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 0.285,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 0.285,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.285,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.285,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 0.3
+        },
+        {
+            "value": 0.285,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 0.3
+        },
+        {
+            "value": 0.285,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 0.2
+        },
+        {
+            "value": 0.285,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.285,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 0.2
+        },
+        {
+            "value": 0.285,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 0.3
+        },
+        {
+            "value": 0.285,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 0.29
+        },
+        {
+            "value": 0.285,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 0.28
+        },
+        {
+            "value": 0.285,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 0.28
+        },
+        {
+            "value": 0.285,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 0.29
+        },
+        {
+            "value": 0.285,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 0.28
+        },
+        {
+            "value": 0.285,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 0.29
+        },
+        {
+            "value": 0.285,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 0.28
+        },
+        {
+            "value": 0.285,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 0.29
+        },
+        {
+            "value": 0.285,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 0.285
+        },
+        {
+            "value": 0.285,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 0.285
+        },
+        {
+            "value": 0.285,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 0.285
+        },
+        {
+            "value": 0.285,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 0.285
+        },
+        {
+            "value": 0.285,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 0.285
+        },
+        {
+            "value": 0.285,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 0.285
+        },
+        {
+            "value": 0.285,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 0.285
+        },
+        {
+            "value": 0.285,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 0.285
+        },
+        {
+            "value": 0.285,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 0.285,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.285,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": 1.955,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.955,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 1.955,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 1.9
+        },
+        {
+            "value": 1.955,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 1.9
+        },
+        {
+            "value": 1.955,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 2.0
+        },
+        {
+            "value": 1.955,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 1.96
+        },
+        {
+            "value": 1.955,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 1.95
+        },
+        {
+            "value": 1.955,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 1.96
+        },
+        {
+            "value": 1.955,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 1.95
+        },
+        {
+            "value": 1.955,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 1.95
+        },
+        {
+            "value": 1.955,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 1.96
+        },
+        {
+            "value": 1.955,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 1.95
+        },
+        {
+            "value": 1.955,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 1.96
+        },
+        {
+            "value": 1.955,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 1.955
+        },
+        {
+            "value": 1.955,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 1.955
+        },
+        {
+            "value": 1.955,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 1.955
+        },
+        {
+            "value": 1.955,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 1.955
+        },
+        {
+            "value": 1.955,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 1.955
+        },
+        {
+            "value": 1.955,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 1.955
+        },
+        {
+            "value": 1.955,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 1.955
+        },
+        {
+            "value": 1.955,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 1.955
+        },
+        {
+            "value": 1.955,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 1.955,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 1.955,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 1.955,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 1.955,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 1.955,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 1.955,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 1.955,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": 2.5,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 3.0
+        },
+        {
+            "value": 2.5,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 2.0
+        },
+        {
+            "value": 2.5,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 2.0
+        },
+        {
+            "value": 2.5,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 3.0
+        },
+        {
+            "value": 2.5,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 2.0
+        },
+        {
+            "value": 2.5,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 3.0
+        },
+        {
+            "value": 2.5,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 2.0
+        },
+        {
+            "value": 2.5,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 3.0
+        },
+        {
+            "value": 2.5,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 2.5
+        },
+        {
+            "value": 2.5,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 2.5,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 2.5,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 2.5,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 2.5,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 2.5,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 2.5,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 2.5,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": -2.5,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": -3.0
+        },
+        {
+            "value": -2.5,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": -2.0
+        },
+        {
+            "value": -2.5,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": -2.0
+        },
+        {
+            "value": -2.5,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": -3.0
+        },
+        {
+            "value": -2.5,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": -2.0
+        },
+        {
+            "value": -2.5,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": -3.0
+        },
+        {
+            "value": -2.5,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": -3.0
+        },
+        {
+            "value": -2.5,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": -2.0
+        },
+        {
+            "value": -2.5,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": -2.5
+        },
+        {
+            "value": -2.5,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": -0.0
+        },
+        {
+            "value": -2.5,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -2.5,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": -0.0
+        },
+        {
+            "value": -2.5,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": -0.0
+        },
+        {
+            "value": -2.5,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -2.5,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": -10.0
+        },
+        {
+            "value": -2.5,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": -10.0
+        },
+        {
+            "value": -2.5,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": -0.0
+        },
+        {
+            "value": 3.5,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 4.0
+        },
+        {
+            "value": 3.5,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 3.0
+        },
+        {
+            "value": 3.5,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 4.0
+        },
+        {
+            "value": 3.5,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 3.0
+        },
+        {
+            "value": 3.5,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 3.0
+        },
+        {
+            "value": 3.5,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 4.0
+        },
+        {
+            "value": 3.5,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 3.0
+        },
+        {
+            "value": 3.5,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 4.0
+        },
+        {
+            "value": 3.5,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 3.5
+        },
+        {
+            "value": 3.5,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 3.5,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 3.5,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 3.5,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 3.5,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 3.5,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 3.5,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 3.5,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": -3.5,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": -4.0
+        },
+        {
+            "value": -3.5,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": -3.0
+        },
+        {
+            "value": -3.5,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": -4.0
+        },
+        {
+            "value": -3.5,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": -3.0
+        },
+        {
+            "value": -3.5,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": -3.0
+        },
+        {
+            "value": -3.5,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": -4.0
+        },
+        {
+            "value": -3.5,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": -4.0
+        },
+        {
+            "value": -3.5,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": -3.0
+        },
+        {
+            "value": -3.5,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": -3.5
+        },
+        {
+            "value": -3.5,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": -0.0
+        },
+        {
+            "value": -3.5,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -3.5,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": -0.0
+        },
+        {
+            "value": -3.5,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": -0.0
+        },
+        {
+            "value": -3.5,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -3.5,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": -10.0
+        },
+        {
+            "value": -3.5,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": -10.0
+        },
+        {
+            "value": -3.5,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": -0.0
+        },
+        {
+            "value": 1.45,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.45,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.45,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 1.0
+        },
+        {
+            "value": 1.45,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 1.0
+        },
+        {
+            "value": 1.45,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.45,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 2.0
+        },
+        {
+            "value": 1.45,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 1.45,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 2.0
+        },
+        {
+            "value": 1.45,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 1.5
+        },
+        {
+            "value": 1.45,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 1.4
+        },
+        {
+            "value": 1.45,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 1.4
+        },
+        {
+            "value": 1.45,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 1.5
+        },
+        {
+            "value": 1.45,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 1.4
+        },
+        {
+            "value": 1.45,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 1.5
+        },
+        {
+            "value": 1.45,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 1.4
+        },
+        {
+            "value": 1.45,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 1.5
+        },
+        {
+            "value": 1.45,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 1.45
+        },
+        {
+            "value": 1.45,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 1.45,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 1.45,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 1.45,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 1.45,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 1.45,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 1.45,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 1.45,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": -1.45,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": -1.0
+        },
+        {
+            "value": -1.45,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": -1.0
+        },
+        {
+            "value": -1.45,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": -1.0
+        },
+        {
+            "value": -1.45,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": -1.0
+        },
+        {
+            "value": -1.45,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": -1.0
+        },
+        {
+            "value": -1.45,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": -2.0
+        },
+        {
+            "value": -1.45,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": -2.0
+        },
+        {
+            "value": -1.45,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": -1.0
+        },
+        {
+            "value": -1.45,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": -1.5
+        },
+        {
+            "value": -1.45,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": -1.4
+        },
+        {
+            "value": -1.45,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": -1.4
+        },
+        {
+            "value": -1.45,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": -1.5
+        },
+        {
+            "value": -1.45,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": -1.4
+        },
+        {
+            "value": -1.45,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": -1.5
+        },
+        {
+            "value": -1.45,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": -1.5
+        },
+        {
+            "value": -1.45,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": -1.4
+        },
+        {
+            "value": -1.45,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": -1.45
+        },
+        {
+            "value": -1.45,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": -0.0
+        },
+        {
+            "value": -1.45,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -1.45,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": -0.0
+        },
+        {
+            "value": -1.45,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": -0.0
+        },
+        {
+            "value": -1.45,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -1.45,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": -10.0
+        },
+        {
+            "value": -1.45,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": -10.0
+        },
+        {
+            "value": -1.45,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": -0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 0.4
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 0.4
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 0.31
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 0.31
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 0.301
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 0.3
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 0.301
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.30000000000000004,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": 5.055,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 5.0
+        },
+        {
+            "value": 5.055,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 5.0
+        },
+        {
+            "value": 5.055,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 5.0
+        },
+        {
+            "value": 5.055,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 5.0
+        },
+        {
+            "value": 5.055,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 5.0
+        },
+        {
+            "value": 5.055,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 6.0
+        },
+        {
+            "value": 5.055,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 5.0
+        },
+        {
+            "value": 5.055,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 6.0
+        },
+        {
+            "value": 5.055,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 5.1
+        },
+        {
+            "value": 5.055,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 5.1
+        },
+        {
+            "value": 5.055,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 5.1
+        },
+        {
+            "value": 5.055,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 5.1
+        },
+        {
+            "value": 5.055,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 5.0
+        },
+        {
+            "value": 5.055,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 5.1
+        },
+        {
+            "value": 5.055,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 5.0
+        },
+        {
+            "value": 5.055,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 5.1
+        },
+        {
+            "value": 5.055,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 5.06
+        },
+        {
+            "value": 5.055,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 5.05
+        },
+        {
+            "value": 5.055,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 5.06
+        },
+        {
+            "value": 5.055,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 5.05
+        },
+        {
+            "value": 5.055,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 5.05
+        },
+        {
+            "value": 5.055,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 5.06
+        },
+        {
+            "value": 5.055,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 5.05
+        },
+        {
+            "value": 5.055,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 5.06
+        },
+        {
+            "value": 5.055,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 5.055
+        },
+        {
+            "value": 5.055,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 5.055
+        },
+        {
+            "value": 5.055,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 5.055
+        },
+        {
+            "value": 5.055,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 5.055
+        },
+        {
+            "value": 5.055,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 5.055
+        },
+        {
+            "value": 5.055,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 5.055
+        },
+        {
+            "value": 5.055,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 5.055
+        },
+        {
+            "value": 5.055,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 5.055
+        },
+        {
+            "value": 5.055,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 5.055,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 10.0
+        },
+        {
+            "value": 5.055,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 10.0
+        },
+        {
+            "value": 5.055,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 10.0
+        },
+        {
+            "value": 5.055,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 5.055,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 5.055,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 5.055,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 1235.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 1235.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 1235.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 1235.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 1234.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 1235.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 1234.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 1235.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 1234.6
+        },
+        {
+            "value": 1234.5678,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 1234.6
+        },
+        {
+            "value": 1234.5678,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 1234.6
+        },
+        {
+            "value": 1234.5678,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 1234.6
+        },
+        {
+            "value": 1234.5678,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 1234.5
+        },
+        {
+            "value": 1234.5678,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 1234.6
+        },
+        {
+            "value": 1234.5678,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 1234.5
+        },
+        {
+            "value": 1234.5678,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 1234.6
+        },
+        {
+            "value": 1234.5678,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 1234.57
+        },
+        {
+            "value": 1234.5678,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 1234.57
+        },
+        {
+            "value": 1234.5678,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 1234.57
+        },
+        {
+            "value": 1234.5678,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 1234.57
+        },
+        {
+            "value": 1234.5678,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 1234.56
+        },
+        {
+            "value": 1234.5678,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 1234.57
+        },
+        {
+            "value": 1234.5678,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 1234.56
+        },
+        {
+            "value": 1234.5678,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 1234.57
+        },
+        {
+            "value": 1234.5678,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 1234.568
+        },
+        {
+            "value": 1234.5678,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 1234.568
+        },
+        {
+            "value": 1234.5678,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 1234.568
+        },
+        {
+            "value": 1234.5678,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 1234.568
+        },
+        {
+            "value": 1234.5678,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 1234.567
+        },
+        {
+            "value": 1234.5678,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 1234.568
+        },
+        {
+            "value": 1234.5678,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 1234.567
+        },
+        {
+            "value": 1234.5678,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 1234.568
+        },
+        {
+            "value": 1234.5678,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 1230.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 1230.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 1230.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 1230.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 1230.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 1240.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 1230.0
+        },
+        {
+            "value": 1234.5678,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 1240.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": -1235.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": -1235.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": -1235.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": -1235.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": -1234.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": -1235.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": -1235.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": -1234.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": -1234.6
+        },
+        {
+            "value": -1234.5678,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": -1234.6
+        },
+        {
+            "value": -1234.5678,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": -1234.6
+        },
+        {
+            "value": -1234.5678,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": -1234.6
+        },
+        {
+            "value": -1234.5678,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": -1234.5
+        },
+        {
+            "value": -1234.5678,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": -1234.6
+        },
+        {
+            "value": -1234.5678,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": -1234.6
+        },
+        {
+            "value": -1234.5678,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": -1234.5
+        },
+        {
+            "value": -1234.5678,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": -1234.57
+        },
+        {
+            "value": -1234.5678,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": -1234.57
+        },
+        {
+            "value": -1234.5678,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": -1234.57
+        },
+        {
+            "value": -1234.5678,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": -1234.57
+        },
+        {
+            "value": -1234.5678,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": -1234.56
+        },
+        {
+            "value": -1234.5678,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": -1234.57
+        },
+        {
+            "value": -1234.5678,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": -1234.57
+        },
+        {
+            "value": -1234.5678,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": -1234.56
+        },
+        {
+            "value": -1234.5678,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": -1234.568
+        },
+        {
+            "value": -1234.5678,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": -1234.568
+        },
+        {
+            "value": -1234.5678,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": -1234.568
+        },
+        {
+            "value": -1234.5678,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": -1234.568
+        },
+        {
+            "value": -1234.5678,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": -1234.567
+        },
+        {
+            "value": -1234.5678,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": -1234.568
+        },
+        {
+            "value": -1234.5678,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": -1234.568
+        },
+        {
+            "value": -1234.5678,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": -1234.567
+        },
+        {
+            "value": -1234.5678,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": -1230.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": -1230.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": -1230.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": -1230.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": -1230.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": -1240.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": -1240.0
+        },
+        {
+            "value": -1234.5678,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": -1230.0
+        },
+        {
+            "value": 0.5,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 0.5,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 1.0
+        },
+        {
+            "value": 0.5,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 0.5,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 0.5,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 0.5
+        },
+        {
+            "value": 0.5,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 0.5,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.5,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": -0.5,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": -1.0
+        },
+        {
+            "value": -0.5,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -0.5,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": -0.0
+        },
+        {
+            "value": -0.5,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": -1.0
+        },
+        {
+            "value": -0.5,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -0.5,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": -1.0
+        },
+        {
+            "value": -0.5,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": -1.0
+        },
+        {
+            "value": -0.5,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": -0.0
+        },
+        {
+            "value": -0.5,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": -0.5
+        },
+        {
+            "value": -0.5,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": -0.0
+        },
+        {
+            "value": -0.5,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -0.5,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": -0.0
+        },
+        {
+            "value": -0.5,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": -0.0
+        },
+        {
+            "value": -0.5,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": -0.0
+        },
+        {
+            "value": -0.5,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": -10.0
+        },
+        {
+            "value": -0.5,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": -10.0
+        },
+        {
+            "value": -0.5,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": -0.0
+        },
+        {
+            "value": 15.5,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 16.0
+        },
+        {
+            "value": 15.5,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 15.0
+        },
+        {
+            "value": 15.5,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 16.0
+        },
+        {
+            "value": 15.5,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 15.0
+        },
+        {
+            "value": 15.5,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 15.0
+        },
+        {
+            "value": 15.5,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 16.0
+        },
+        {
+            "value": 15.5,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 15.0
+        },
+        {
+            "value": 15.5,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 16.0
+        },
+        {
+            "value": 15.5,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 15.5
+        },
+        {
+            "value": 15.5,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 20.0
+        },
+        {
+            "value": 15.5,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 20.0
+        },
+        {
+            "value": 15.5,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 20.0
+        },
+        {
+            "value": 15.5,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 20.0
+        },
+        {
+            "value": 15.5,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 10.0
+        },
+        {
+            "value": 15.5,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 20.0
+        },
+        {
+            "value": 15.5,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 10.0
+        },
+        {
+            "value": 15.5,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 20.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 2.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 2.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 1.1
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 1.1
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 1.01
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 1.01
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 1.001
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 1.001
+        },
+        {
+            "value": 1.0000000001,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 1.0000000001,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": 2.675,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 3.0
+        },
+        {
+            "value": 2.675,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 3.0
+        },
+        {
+            "value": 2.675,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 3.0
+        },
+        {
+            "value": 2.675,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 3.0
+        },
+        {
+            "value": 2.675,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 2.0
+        },
+        {
+            "value": 2.675,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 3.0
+        },
+        {
+            "value": 2.675,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 2.0
+        },
+        {
+            "value": 2.675,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 3.0
+        },
+        {
+            "value": 2.675,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 2.7
+        },
+        {
+            "value": 2.675,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 2.7
+        },
+        {
+            "value": 2.675,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 2.7
+        },
+        {
+            "value": 2.675,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 2.7
+        },
+        {
+            "value": 2.675,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 2.6
+        },
+        {
+            "value": 2.675,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 2.7
+        },
+        {
+            "value": 2.675,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 2.6
+        },
+        {
+            "value": 2.675,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 2.7
+        },
+        {
+            "value": 2.675,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 2.68
+        },
+        {
+            "value": 2.675,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 2.67
+        },
+        {
+            "value": 2.675,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 2.68
+        },
+        {
+            "value": 2.675,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 2.67
+        },
+        {
+            "value": 2.675,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 2.67
+        },
+        {
+            "value": 2.675,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 2.68
+        },
+        {
+            "value": 2.675,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 2.67
+        },
+        {
+            "value": 2.675,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 2.68
+        },
+        {
+            "value": 2.675,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 2.675
+        },
+        {
+            "value": 2.675,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 2.675
+        },
+        {
+            "value": 2.675,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 2.675
+        },
+        {
+            "value": 2.675,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 2.675
+        },
+        {
+            "value": 2.675,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 2.675
+        },
+        {
+            "value": 2.675,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 2.675
+        },
+        {
+            "value": 2.675,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 2.675
+        },
+        {
+            "value": 2.675,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 2.675
+        },
+        {
+            "value": 2.675,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 2.675,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 2.675,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 2.675,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 2.675,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 2.675,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 2.675,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 2.675,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": 0.0,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 0.0,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 7.0,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 7.0
+        },
+        {
+            "value": 7.0,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 7.0,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 10.0
+        },
+        {
+            "value": 7.0,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 10.0
+        },
+        {
+            "value": 7.0,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 10.0
+        },
+        {
+            "value": 7.0,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 7.0,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 7.0,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 7.0,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 10000000000000000.0,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10000000000000000.0
+        },
+        {
+            "value": 123456.789,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 123457.0
+        },
+        {
+            "value": 123456.789,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 123457.0
+        },
+        {
+            "value": 123456.789,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 123457.0
+        },
+        {
+            "value": 123456.789,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 123457.0
+        },
+        {
+            "value": 123456.789,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 123456.0
+        },
+        {
+            "value": 123456.789,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 123457.0
+        },
+        {
+            "value": 123456.789,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 123456.0
+        },
+        {
+            "value": 123456.789,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 123457.0
+        },
+        {
+            "value": 123456.789,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 123456.8
+        },
+        {
+            "value": 123456.789,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 123456.8
+        },
+        {
+            "value": 123456.789,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 123456.8
+        },
+        {
+            "value": 123456.789,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 123456.8
+        },
+        {
+            "value": 123456.789,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 123456.7
+        },
+        {
+            "value": 123456.789,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 123456.8
+        },
+        {
+            "value": 123456.789,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 123456.7
+        },
+        {
+            "value": 123456.789,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 123456.8
+        },
+        {
+            "value": 123456.789,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 123456.79
+        },
+        {
+            "value": 123456.789,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 123456.79
+        },
+        {
+            "value": 123456.789,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 123456.79
+        },
+        {
+            "value": 123456.789,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 123456.79
+        },
+        {
+            "value": 123456.789,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 123456.78
+        },
+        {
+            "value": 123456.789,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 123456.79
+        },
+        {
+            "value": 123456.789,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 123456.78
+        },
+        {
+            "value": 123456.789,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 123456.79
+        },
+        {
+            "value": 123456.789,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 123456.789
+        },
+        {
+            "value": 123456.789,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 123456.789
+        },
+        {
+            "value": 123456.789,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 123456.789
+        },
+        {
+            "value": 123456.789,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 123456.789
+        },
+        {
+            "value": 123456.789,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 123456.789
+        },
+        {
+            "value": 123456.789,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 123456.789
+        },
+        {
+            "value": 123456.789,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 123456.789
+        },
+        {
+            "value": 123456.789,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 123456.789
+        },
+        {
+            "value": 123456.789,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 123460.0
+        },
+        {
+            "value": 123456.789,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 123460.0
+        },
+        {
+            "value": 123456.789,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 123460.0
+        },
+        {
+            "value": 123456.789,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 123460.0
+        },
+        {
+            "value": 123456.789,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 123450.0
+        },
+        {
+            "value": 123456.789,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 123460.0
+        },
+        {
+            "value": 123456.789,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 123450.0
+        },
+        {
+            "value": 123456.789,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 123460.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 1.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 1.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 0.1
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 0.1
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 0.01
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 0.01
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 0.001
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 0.001
+        },
+        {
+            "value": 4.9e-6,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 10.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 0.0
+        },
+        {
+            "value": 4.9e-6,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 10.0
+        },
+        {
+            "value": 99.995,
+            "precision": 0,
+            "mode": "HalfAwayFromZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 0,
+            "mode": "HalfTowardsZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 0,
+            "mode": "HalfEven",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 0,
+            "mode": "HalfOdd",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 0,
+            "mode": "TowardsZero",
+            "result": 99.0
+        },
+        {
+            "value": 99.995,
+            "precision": 0,
+            "mode": "AwayFromZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 0,
+            "mode": "NegativeInfinity",
+            "result": 99.0
+        },
+        {
+            "value": 99.995,
+            "precision": 0,
+            "mode": "PositiveInfinity",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 1,
+            "mode": "HalfAwayFromZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 1,
+            "mode": "HalfTowardsZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 1,
+            "mode": "HalfEven",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 1,
+            "mode": "HalfOdd",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 1,
+            "mode": "TowardsZero",
+            "result": 99.9
+        },
+        {
+            "value": 99.995,
+            "precision": 1,
+            "mode": "AwayFromZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 1,
+            "mode": "NegativeInfinity",
+            "result": 99.9
+        },
+        {
+            "value": 99.995,
+            "precision": 1,
+            "mode": "PositiveInfinity",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 2,
+            "mode": "HalfAwayFromZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 2,
+            "mode": "HalfTowardsZero",
+            "result": 99.99
+        },
+        {
+            "value": 99.995,
+            "precision": 2,
+            "mode": "HalfEven",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 2,
+            "mode": "HalfOdd",
+            "result": 99.99
+        },
+        {
+            "value": 99.995,
+            "precision": 2,
+            "mode": "TowardsZero",
+            "result": 99.99
+        },
+        {
+            "value": 99.995,
+            "precision": 2,
+            "mode": "AwayFromZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 2,
+            "mode": "NegativeInfinity",
+            "result": 99.99
+        },
+        {
+            "value": 99.995,
+            "precision": 2,
+            "mode": "PositiveInfinity",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": 3,
+            "mode": "HalfAwayFromZero",
+            "result": 99.995
+        },
+        {
+            "value": 99.995,
+            "precision": 3,
+            "mode": "HalfTowardsZero",
+            "result": 99.995
+        },
+        {
+            "value": 99.995,
+            "precision": 3,
+            "mode": "HalfEven",
+            "result": 99.995
+        },
+        {
+            "value": 99.995,
+            "precision": 3,
+            "mode": "HalfOdd",
+            "result": 99.995
+        },
+        {
+            "value": 99.995,
+            "precision": 3,
+            "mode": "TowardsZero",
+            "result": 99.995
+        },
+        {
+            "value": 99.995,
+            "precision": 3,
+            "mode": "AwayFromZero",
+            "result": 99.995
+        },
+        {
+            "value": 99.995,
+            "precision": 3,
+            "mode": "NegativeInfinity",
+            "result": 99.995
+        },
+        {
+            "value": 99.995,
+            "precision": 3,
+            "mode": "PositiveInfinity",
+            "result": 99.995
+        },
+        {
+            "value": 99.995,
+            "precision": -1,
+            "mode": "HalfAwayFromZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": -1,
+            "mode": "HalfTowardsZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": -1,
+            "mode": "HalfEven",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": -1,
+            "mode": "HalfOdd",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": -1,
+            "mode": "TowardsZero",
+            "result": 90.0
+        },
+        {
+            "value": 99.995,
+            "precision": -1,
+            "mode": "AwayFromZero",
+            "result": 100.0
+        },
+        {
+            "value": 99.995,
+            "precision": -1,
+            "mode": "NegativeInfinity",
+            "result": 90.0
+        },
+        {
+            "value": 99.995,
+            "precision": -1,
+            "mode": "PositiveInfinity",
+            "result": 100.0
+        }
+    ],
+    "change": [
+        {
+            "current": 10.0,
+            "previous": 5.0,
+            "precision": 0,
+            "result": 100.0
+        },
+        {
+            "current": 10.0,
+            "previous": 5.0,
+            "precision": 2,
+            "result": 100.0
+        },
+        {
+            "current": 5.0,
+            "previous": 10.0,
+            "precision": 0,
+            "result": -50.0
+        },
+        {
+            "current": 5.0,
+            "previous": 10.0,
+            "precision": 2,
+            "result": -50.0
+        },
+        {
+            "current": 0.0,
+            "previous": 0.0,
+            "precision": 0,
+            "result": 0.0
+        },
+        {
+            "current": 0.0,
+            "previous": 0.0,
+            "precision": 2,
+            "result": 0.0
+        },
+        {
+            "current": 5.0,
+            "previous": 0.0,
+            "precision": 0,
+            "result": 100.0
+        },
+        {
+            "current": 5.0,
+            "previous": 0.0,
+            "precision": 2,
+            "result": 100.0
+        },
+        {
+            "current": -5.0,
+            "previous": 0.0,
+            "precision": 0,
+            "result": -100.0
+        },
+        {
+            "current": -5.0,
+            "previous": 0.0,
+            "precision": 2,
+            "result": -100.0
+        },
+        {
+            "current": -50.0,
+            "previous": -100.0,
+            "precision": 0,
+            "result": 50.0
+        },
+        {
+            "current": -50.0,
+            "previous": -100.0,
+            "precision": 2,
+            "result": 50.0
+        },
+        {
+            "current": 1.0,
+            "previous": 3.0,
+            "precision": 0,
+            "result": -67.0
+        },
+        {
+            "current": 1.0,
+            "previous": 3.0,
+            "precision": 2,
+            "result": -66.67
+        },
+        {
+            "current": 2.0,
+            "previous": 3.0,
+            "precision": 0,
+            "result": -33.0
+        },
+        {
+            "current": 2.0,
+            "previous": 3.0,
+            "precision": 2,
+            "result": -33.33
+        },
+        {
+            "current": 100.0,
+            "previous": 7.0,
+            "precision": 0,
+            "result": 1329.0
+        },
+        {
+            "current": 100.0,
+            "previous": 7.0,
+            "precision": 2,
+            "result": 1328.57
+        }
+    ],
+    "percentage": [
+        {
+            "current": 1.0,
+            "max": 3.0,
+            "precision": 0,
+            "result": 33.0
+        },
+        {
+            "current": 1.0,
+            "max": 3.0,
+            "precision": 2,
+            "result": 33.33
+        },
+        {
+            "current": 5.0,
+            "max": 0.0,
+            "precision": 0,
+            "result": 100.0
+        },
+        {
+            "current": 5.0,
+            "max": 0.0,
+            "precision": 2,
+            "result": 100.0
+        },
+        {
+            "current": 0.0,
+            "max": 0.0,
+            "precision": 0,
+            "result": 0.0
+        },
+        {
+            "current": 0.0,
+            "max": 0.0,
+            "precision": 2,
+            "result": 0.0
+        },
+        {
+            "current": -1.0,
+            "max": 0.0,
+            "precision": 0,
+            "result": 0.0
+        },
+        {
+            "current": -1.0,
+            "max": 0.0,
+            "precision": 2,
+            "result": 0.0
+        },
+        {
+            "current": 150.0,
+            "max": 100.0,
+            "precision": 0,
+            "result": 150.0
+        },
+        {
+            "current": 150.0,
+            "max": 100.0,
+            "precision": 2,
+            "result": 150.0
+        },
+        {
+            "current": 2.0,
+            "max": 3.0,
+            "precision": 0,
+            "result": 67.0
+        },
+        {
+            "current": 2.0,
+            "max": 3.0,
+            "precision": 2,
+            "result": 66.67
+        }
+    ]
+}

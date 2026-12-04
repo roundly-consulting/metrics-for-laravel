@@ -1,0 +1,2017 @@
+{
+    "datasets": {
+        "base": {
+            "now": "2023-03-10 10:00:00",
+            "rows": [
+                {
+                    "balance": "100",
+                    "type": "user",
+                    "plan": "basic",
+                    "created_at": "2023-03-10 09:00:00"
+                },
+                {
+                    "balance": "50.5",
+                    "type": "admin",
+                    "plan": "pro",
+                    "created_at": "2023-03-10 01:30:00"
+                },
+                {
+                    "balance": "20",
+                    "type": "user",
+                    "plan": null,
+                    "created_at": "2023-03-09 12:00:00"
+                },
+                {
+                    "balance": "30.25",
+                    "type": "user",
+                    "plan": "",
+                    "created_at": "2023-03-08 23:59:59"
+                },
+                {
+                    "balance": "9",
+                    "type": "free",
+                    "plan": "pro",
+                    "created_at": "2023-03-07 16:20:00"
+                },
+                {
+                    "balance": "10",
+                    "type": "pro",
+                    "plan": "basic",
+                    "created_at": "2023-03-06 00:00:00"
+                },
+                {
+                    "balance": "200",
+                    "type": "pro",
+                    "plan": "basic",
+                    "created_at": "2023-03-05 18:00:00"
+                },
+                {
+                    "balance": "75",
+                    "type": "admin",
+                    "plan": null,
+                    "created_at": "2023-02-28 10:00:00"
+                },
+                {
+                    "balance": "5",
+                    "type": "user",
+                    "plan": "basic",
+                    "created_at": "2023-02-01 00:00:00"
+                },
+                {
+                    "balance": "12.12345",
+                    "type": "free",
+                    "plan": "",
+                    "created_at": "2023-01-01 12:00:00"
+                },
+                {
+                    "balance": "40",
+                    "type": "free",
+                    "plan": "pro",
+                    "created_at": "2022-12-31 23:00:00"
+                },
+                {
+                    "balance": "60",
+                    "type": "user",
+                    "plan": null,
+                    "created_at": "2022-11-15 08:15:00"
+                },
+                {
+                    "balance": "33.3333",
+                    "type": "admin",
+                    "plan": "basic",
+                    "created_at": "2022-03-10 09:59:00"
+                },
+                {
+                    "balance": "1",
+                    "type": "user",
+                    "plan": "Other",
+                    "created_at": "2021-06-30 14:45:00"
+                },
+                {
+                    "balance": "7",
+                    "type": "free",
+                    "plan": "basic",
+                    "created_at": "2020-12-31 20:00:00"
+                }
+            ]
+        },
+        "autumn": {
+            "now": "2026-10-27 10:00:00",
+            "rows": [
+                {
+                    "balance": "1",
+                    "type": "pro",
+                    "plan": "a",
+                    "created_at": "2026-10-23 22:30:00"
+                },
+                {
+                    "balance": "2",
+                    "type": "free",
+                    "plan": "a",
+                    "created_at": "2026-10-24 22:30:00"
+                },
+                {
+                    "balance": "4",
+                    "type": "pro",
+                    "plan": "b",
+                    "created_at": "2026-10-25 00:30:00"
+                },
+                {
+                    "balance": "8",
+                    "type": "pro",
+                    "plan": null,
+                    "created_at": "2026-10-25 01:30:00"
+                },
+                {
+                    "balance": "16",
+                    "type": "free",
+                    "plan": "b",
+                    "created_at": "2026-10-25 22:30:00"
+                },
+                {
+                    "balance": "32",
+                    "type": "pro",
+                    "plan": "a",
+                    "created_at": "2026-10-25 23:30:00"
+                },
+                {
+                    "balance": "64",
+                    "type": "free",
+                    "plan": "b",
+                    "created_at": "2026-10-27 09:15:00"
+                }
+            ]
+        },
+        "spring": {
+            "now": "2026-03-30 10:00:00",
+            "rows": [
+                {
+                    "balance": "1",
+                    "type": "pro",
+                    "plan": "a",
+                    "created_at": "2026-03-28 23:10:00"
+                },
+                {
+                    "balance": "2",
+                    "type": "pro",
+                    "plan": "a",
+                    "created_at": "2026-03-29 00:40:00"
+                },
+                {
+                    "balance": "4",
+                    "type": "free",
+                    "plan": "b",
+                    "created_at": "2026-03-29 01:30:00"
+                },
+                {
+                    "balance": "8",
+                    "type": "pro",
+                    "plan": "b",
+                    "created_at": "2026-03-29 02:05:00"
+                },
+                {
+                    "balance": "16",
+                    "type": "free",
+                    "plan": "a",
+                    "created_at": "2026-03-29 18:45:00"
+                },
+                {
+                    "balance": "32",
+                    "type": "pro",
+                    "plan": "b",
+                    "created_at": "2026-03-30 09:00:00"
+                }
+            ]
+        }
+    },
+    "cases": [
+        {
+            "spec": {
+                "id": "value-count-all",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "envelope": true
+            },
+            "output": {
+                "name": "Pending Value",
+                "description": "",
+                "prefix": "",
+                "suffix": "",
+                "range": {
+                    "current": "ALL",
+                    "available": {
+                        "7": "7 Days",
+                        "14": "14 Days",
+                        "30": "30 Days",
+                        "60": "60 Days",
+                        "90": "90 Days",
+                        "365": "365 Days",
+                        "YESTERDAY": "Yesterday",
+                        "TODAY": "Today",
+                        "WTD": "Week To Date",
+                        "MTD": "Month To Date",
+                        "QTD": "Quarter To Date",
+                        "YTD": "Year To Date",
+                        "THIS_WEEK": "This Week",
+                        "LAST_WEEK": "Last Week",
+                        "THIS_MONTH": "This Month",
+                        "LAST_MONTH": "Last Month",
+                        "THIS_QUARTER": "This Quarter",
+                        "LAST_QUARTER": "Last Quarter",
+                        "THIS_YEAR": "This Year",
+                        "LAST_YEAR": "Last Year",
+                        "CUSTOM": "Custom",
+                        "ALL": "All"
+                    },
+                    "custom": {
+                        "start": null,
+                        "end": null
+                    }
+                },
+                "result": {
+                    "value": 15,
+                    "previous": null,
+                    "change": {
+                        "percentage": null,
+                        "is_increase": null
+                    }
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-sum-all",
+                "dataset": "base",
+                "type": "value",
+                "fn": "sum",
+                "column": "balance",
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "value": 653.21,
+                "previous": null,
+                "change": {
+                    "percentage": null,
+                    "is_increase": null
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-average-all",
+                "dataset": "base",
+                "type": "value",
+                "fn": "average",
+                "column": "balance",
+                "precision": [
+                    3,
+                    "HalfEven"
+                ]
+            },
+            "output": {
+                "value": 43.547,
+                "previous": null,
+                "change": {
+                    "percentage": null,
+                    "is_increase": null
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-max-30-days",
+                "dataset": "base",
+                "type": "value",
+                "fn": "max",
+                "column": "balance",
+                "range": "30"
+            },
+            "output": {
+                "value": 200,
+                "previous": null,
+                "change": {
+                    "percentage": null,
+                    "is_increase": null
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-min-365-days",
+                "dataset": "base",
+                "type": "value",
+                "fn": "min",
+                "column": "balance",
+                "range": "365",
+                "precision": [
+                    4,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "value": 5,
+                "previous": null,
+                "change": {
+                    "percentage": null,
+                    "is_increase": null
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-today-change",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "TODAY",
+                "change": true
+            },
+            "output": {
+                "value": 2,
+                "previous": 1,
+                "change": {
+                    "percentage": 100,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-yesterday-change",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "YESTERDAY",
+                "change": true,
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "value": 1,
+                "previous": 1,
+                "change": {
+                    "percentage": 0,
+                    "is_increase": false
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-mtd-change",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "MTD",
+                "change": true
+            },
+            "output": {
+                "value": 7,
+                "previous": 1,
+                "change": {
+                    "percentage": 600,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-sum-this-month-compare",
+                "dataset": "base",
+                "type": "value",
+                "fn": "sum",
+                "column": "balance",
+                "range": "THIS_MONTH",
+                "compare": [
+                    "LAST_YEAR",
+                    null,
+                    null
+                ],
+                "precision": [
+                    1,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "value": 419.8,
+                "previous": 133.3,
+                "change": {
+                    "percentage": 214.9,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-custom-change",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "CUSTOM",
+                "custom": [
+                    "2023-03-06",
+                    "2023-03-09"
+                ],
+                "change": true
+            },
+            "output": {
+                "value": 4,
+                "previous": 1,
+                "change": {
+                    "percentage": 300,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-custom-compare",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "CUSTOM",
+                "custom": [
+                    "2023-03-01 00:00:00",
+                    "2023-03-10 23:59:59"
+                ],
+                "compare": [
+                    "CUSTOM",
+                    "2023-02-01",
+                    "2023-02-28"
+                ]
+            },
+            "output": {
+                "value": 7,
+                "previous": 2,
+                "change": {
+                    "percentage": 250,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-wtd-new-york",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "WTD",
+                "change": true,
+                "timezone": "America/New_York"
+            },
+            "output": {
+                "value": 5,
+                "previous": 1,
+                "change": {
+                    "percentage": 400,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-sum-ytd-change",
+                "dataset": "base",
+                "type": "value",
+                "fn": "sum",
+                "column": "balance",
+                "range": "YTD",
+                "change": true,
+                "precision": [
+                    1,
+                    "TowardsZero"
+                ]
+            },
+            "output": {
+                "value": 511.8,
+                "previous": 33.3,
+                "change": {
+                    "percentage": 1436.9,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-last-quarter",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "LAST_QUARTER",
+                "change": true
+            },
+            "output": {
+                "value": 2,
+                "previous": 0,
+                "change": {
+                    "percentage": 100,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-qtd",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "QTD",
+                "change": true
+            },
+            "output": {
+                "value": 10,
+                "previous": 1,
+                "change": {
+                    "percentage": 900,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-last-week",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "LAST_WEEK",
+                "change": true
+            },
+            "output": {
+                "value": 2,
+                "previous": 0,
+                "change": {
+                    "percentage": 100,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-this-week",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "THIS_WEEK",
+                "change": true
+            },
+            "output": {
+                "value": 6,
+                "previous": 2,
+                "change": {
+                    "percentage": 200,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-last-month",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "LAST_MONTH",
+                "change": true
+            },
+            "output": {
+                "value": 2,
+                "previous": 1,
+                "change": {
+                    "percentage": 100,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-this-year",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "THIS_YEAR",
+                "change": true
+            },
+            "output": {
+                "value": 10,
+                "previous": 3,
+                "change": {
+                    "percentage": 233,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-count-14-days",
+                "dataset": "base",
+                "type": "value",
+                "fn": "count",
+                "range": "14",
+                "change": true,
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "value": 8,
+                "previous": 0,
+                "change": {
+                    "percentage": 100,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-sum-90-days-up",
+                "dataset": "base",
+                "type": "value",
+                "fn": "sum",
+                "column": "balance",
+                "range": "90",
+                "precision": [
+                    0,
+                    "PositiveInfinity"
+                ]
+            },
+            "output": {
+                "value": 552,
+                "previous": null,
+                "change": {
+                    "percentage": null,
+                    "is_increase": null
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-sum-90-days-down",
+                "dataset": "base",
+                "type": "value",
+                "fn": "sum",
+                "column": "balance",
+                "range": "90",
+                "precision": [
+                    0,
+                    "NegativeInfinity"
+                ]
+            },
+            "output": {
+                "value": 551,
+                "previous": null,
+                "change": {
+                    "percentage": null,
+                    "is_increase": null
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "value-average-presented",
+                "dataset": "base",
+                "type": "value",
+                "fn": "average",
+                "column": "balance",
+                "range": "60",
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ],
+                "name": "Average balance",
+                "description": "Mean of every balance",
+                "prefix": "$",
+                "suffix": " USD",
+                "format": true,
+                "envelope": true
+            },
+            "output": {
+                "name": "Average balance",
+                "description": "Mean of every balance",
+                "prefix": "$",
+                "suffix": " USD",
+                "range": {
+                    "current": "60",
+                    "available": {
+                        "7": "7 Days",
+                        "14": "14 Days",
+                        "30": "30 Days",
+                        "60": "60 Days",
+                        "90": "90 Days",
+                        "365": "365 Days",
+                        "YESTERDAY": "Yesterday",
+                        "TODAY": "Today",
+                        "WTD": "Week To Date",
+                        "MTD": "Month To Date",
+                        "QTD": "Quarter To Date",
+                        "YTD": "Year To Date",
+                        "THIS_WEEK": "This Week",
+                        "LAST_WEEK": "Last Week",
+                        "THIS_MONTH": "This Month",
+                        "LAST_MONTH": "Last Month",
+                        "THIS_QUARTER": "This Quarter",
+                        "LAST_QUARTER": "Last Quarter",
+                        "THIS_YEAR": "This Year",
+                        "LAST_YEAR": "Last Year",
+                        "CUSTOM": "Custom",
+                        "ALL": "All"
+                    },
+                    "custom": {
+                        "start": null,
+                        "end": null
+                    }
+                },
+                "result": {
+                    "value": 55.53,
+                    "previous": null,
+                    "change": {
+                        "percentage": null,
+                        "is_increase": null
+                    },
+                    "formatted": "55.53"
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "progress-count-this-month",
+                "dataset": "base",
+                "type": "progress",
+                "fn": "count",
+                "range": "THIS_MONTH",
+                "target": 10,
+                "change": true
+            },
+            "output": {
+                "value": 7,
+                "progress": 70,
+                "previous": 2,
+                "previous_progress": 20,
+                "target": 10,
+                "avoid": false,
+                "change": {
+                    "percentage": 250,
+                    "is_increase": true,
+                    "progress": 50,
+                    "value": 5
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "progress-sum-year-avoid",
+                "dataset": "base",
+                "type": "progress",
+                "fn": "sum",
+                "column": "balance",
+                "range": "THIS_YEAR",
+                "target": 1000,
+                "avoid": true,
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "value": 511.87,
+                "progress": 51.19,
+                "previous": null,
+                "previous_progress": null,
+                "target": 1000,
+                "avoid": true,
+                "change": {
+                    "percentage": null,
+                    "is_increase": null,
+                    "progress": null,
+                    "value": null
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "progress-count-zero-target",
+                "dataset": "base",
+                "type": "progress",
+                "fn": "count",
+                "target": 0,
+                "envelope": true,
+                "format": true
+            },
+            "output": {
+                "name": "Pending Progress",
+                "description": "",
+                "prefix": "",
+                "suffix": "",
+                "range": {
+                    "current": "ALL",
+                    "available": {
+                        "7": "7 Days",
+                        "14": "14 Days",
+                        "30": "30 Days",
+                        "60": "60 Days",
+                        "90": "90 Days",
+                        "365": "365 Days",
+                        "YESTERDAY": "Yesterday",
+                        "TODAY": "Today",
+                        "WTD": "Week To Date",
+                        "MTD": "Month To Date",
+                        "QTD": "Quarter To Date",
+                        "YTD": "Year To Date",
+                        "THIS_WEEK": "This Week",
+                        "LAST_WEEK": "Last Week",
+                        "THIS_MONTH": "This Month",
+                        "LAST_MONTH": "Last Month",
+                        "THIS_QUARTER": "This Quarter",
+                        "LAST_QUARTER": "Last Quarter",
+                        "THIS_YEAR": "This Year",
+                        "LAST_YEAR": "Last Year",
+                        "CUSTOM": "Custom",
+                        "ALL": "All"
+                    },
+                    "custom": {
+                        "start": null,
+                        "end": null
+                    }
+                },
+                "result": {
+                    "value": 15,
+                    "progress": 100,
+                    "previous": null,
+                    "previous_progress": null,
+                    "target": 0,
+                    "avoid": false,
+                    "change": {
+                        "percentage": null,
+                        "is_increase": null,
+                        "progress": null,
+                        "value": null
+                    },
+                    "formatted": "15.00"
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "progress-count-yesterday",
+                "dataset": "base",
+                "type": "progress",
+                "fn": "count",
+                "range": "YESTERDAY",
+                "target": 3,
+                "change": true,
+                "precision": [
+                    1,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "value": 1,
+                "progress": 33.3,
+                "previous": 1,
+                "previous_progress": 33.3,
+                "target": 3,
+                "avoid": false,
+                "change": {
+                    "percentage": 0,
+                    "is_increase": false,
+                    "progress": 0,
+                    "value": 0
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-count-daily-7",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "range": "7",
+                "unit": "DAY"
+            },
+            "output": {
+                "trends": {
+                    "2023-03-03": 0,
+                    "2023-03-04": 0,
+                    "2023-03-05": 1,
+                    "2023-03-06": 1,
+                    "2023-03-07": 1,
+                    "2023-03-08": 1,
+                    "2023-03-09": 1,
+                    "2023-03-10": 2
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-sum-monthly-365",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "sum",
+                "column": "balance",
+                "range": "365",
+                "unit": "MONTH",
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "trends": {
+                    "2022-03": 0,
+                    "2022-04": 0,
+                    "2022-05": 0,
+                    "2022-06": 0,
+                    "2022-07": 0,
+                    "2022-08": 0,
+                    "2022-09": 0,
+                    "2022-10": 0,
+                    "2022-11": 60,
+                    "2022-12": 40,
+                    "2023-01": 12.12,
+                    "2023-02": 80,
+                    "2023-03": 419.75
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-count-weekly-all",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "unit": "WEEK"
+            },
+            "output": {
+                "trends": {
+                    "2020-53": 1,
+                    "2021-01": 0,
+                    "2021-02": 0,
+                    "2021-03": 0,
+                    "2021-04": 0,
+                    "2021-05": 0,
+                    "2021-06": 0,
+                    "2021-07": 0,
+                    "2021-08": 0,
+                    "2021-09": 0,
+                    "2021-10": 0,
+                    "2021-11": 0,
+                    "2021-12": 0,
+                    "2021-13": 0,
+                    "2021-14": 0,
+                    "2021-15": 0,
+                    "2021-16": 0,
+                    "2021-17": 0,
+                    "2021-18": 0,
+                    "2021-19": 0,
+                    "2021-20": 0,
+                    "2021-21": 0,
+                    "2021-22": 0,
+                    "2021-23": 0,
+                    "2021-24": 0,
+                    "2021-25": 0,
+                    "2021-26": 1,
+                    "2021-27": 0,
+                    "2021-28": 0,
+                    "2021-29": 0,
+                    "2021-30": 0,
+                    "2021-31": 0,
+                    "2021-32": 0,
+                    "2021-33": 0,
+                    "2021-34": 0,
+                    "2021-35": 0,
+                    "2021-36": 0,
+                    "2021-37": 0,
+                    "2021-38": 0,
+                    "2021-39": 0,
+                    "2021-40": 0,
+                    "2021-41": 0,
+                    "2021-42": 0,
+                    "2021-43": 0,
+                    "2021-44": 0,
+                    "2021-45": 0,
+                    "2021-46": 0,
+                    "2021-47": 0,
+                    "2021-48": 0,
+                    "2021-49": 0,
+                    "2021-50": 0,
+                    "2021-51": 0,
+                    "2021-52": 0,
+                    "2022-01": 0,
+                    "2022-02": 0,
+                    "2022-03": 0,
+                    "2022-04": 0,
+                    "2022-05": 0,
+                    "2022-06": 0,
+                    "2022-07": 0,
+                    "2022-08": 0,
+                    "2022-09": 0,
+                    "2022-10": 1,
+                    "2022-11": 0,
+                    "2022-12": 0,
+                    "2022-13": 0,
+                    "2022-14": 0,
+                    "2022-15": 0,
+                    "2022-16": 0,
+                    "2022-17": 0,
+                    "2022-18": 0,
+                    "2022-19": 0,
+                    "2022-20": 0,
+                    "2022-21": 0,
+                    "2022-22": 0,
+                    "2022-23": 0,
+                    "2022-24": 0,
+                    "2022-25": 0,
+                    "2022-26": 0,
+                    "2022-27": 0,
+                    "2022-28": 0,
+                    "2022-29": 0,
+                    "2022-30": 0,
+                    "2022-31": 0,
+                    "2022-32": 0,
+                    "2022-33": 0,
+                    "2022-34": 0,
+                    "2022-35": 0,
+                    "2022-36": 0,
+                    "2022-37": 0,
+                    "2022-38": 0,
+                    "2022-39": 0,
+                    "2022-40": 0,
+                    "2022-41": 0,
+                    "2022-42": 0,
+                    "2022-43": 0,
+                    "2022-44": 0,
+                    "2022-45": 0,
+                    "2022-46": 1,
+                    "2022-47": 0,
+                    "2022-48": 0,
+                    "2022-49": 0,
+                    "2022-50": 0,
+                    "2022-51": 0,
+                    "2022-52": 2,
+                    "2023-01": 0,
+                    "2023-02": 0,
+                    "2023-03": 0,
+                    "2023-04": 0,
+                    "2023-05": 1,
+                    "2023-06": 0,
+                    "2023-07": 0,
+                    "2023-08": 0,
+                    "2023-09": 2,
+                    "2023-10": 6
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-average-yearly-all",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "average",
+                "column": "balance",
+                "unit": "YEAR",
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "trends": {
+                    "2020": 7,
+                    "2021": 1,
+                    "2022": 44.44,
+                    "2023": 51.19
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-count-hourly-today-bratislava",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "range": "TODAY",
+                "unit": "HOUR",
+                "timezone": "Europe/Bratislava"
+            },
+            "output": {
+                "trends": {
+                    "2023-03-10 00:00": 0,
+                    "2023-03-10 01:00": 0,
+                    "2023-03-10 02:00": 1,
+                    "2023-03-10 03:00": 0,
+                    "2023-03-10 04:00": 0,
+                    "2023-03-10 05:00": 0,
+                    "2023-03-10 06:00": 0,
+                    "2023-03-10 07:00": 0,
+                    "2023-03-10 08:00": 0,
+                    "2023-03-10 09:00": 0,
+                    "2023-03-10 10:00": 1,
+                    "2023-03-10 11:00": 0,
+                    "2023-03-10 12:00": 0,
+                    "2023-03-10 13:00": 0,
+                    "2023-03-10 14:00": 0,
+                    "2023-03-10 15:00": 0,
+                    "2023-03-10 16:00": 0,
+                    "2023-03-10 17:00": 0,
+                    "2023-03-10 18:00": 0,
+                    "2023-03-10 19:00": 0,
+                    "2023-03-10 20:00": 0,
+                    "2023-03-10 21:00": 0,
+                    "2023-03-10 22:00": 0,
+                    "2023-03-10 23:00": 0
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-count-minutely-custom",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "range": "CUSTOM",
+                "custom": [
+                    "2023-03-10 08:58:00",
+                    "2023-03-10 09:01:30"
+                ],
+                "unit": "MINUTE"
+            },
+            "output": {
+                "trends": {
+                    "2023-03-10 08:58:00": 0,
+                    "2023-03-10 08:59:00": 0,
+                    "2023-03-10 09:00:00": 1,
+                    "2023-03-10 09:01:00": 0
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-count-daily-mtd-no-gaps",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "range": "MTD",
+                "unit": "DAY",
+                "gaps": false
+            },
+            "output": {
+                "trends": {
+                    "2023-03-05": 1,
+                    "2023-03-06": 1,
+                    "2023-03-07": 1,
+                    "2023-03-08": 1,
+                    "2023-03-09": 1,
+                    "2023-03-10": 2
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-count-monthly-series",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "range": "THIS_YEAR",
+                "unit": "MONTH",
+                "series": "type"
+            },
+            "output": {
+                "trends": {
+                    "2023-01": 1,
+                    "2023-02": 2,
+                    "2023-03": 7,
+                    "2023-04": 0,
+                    "2023-05": 0,
+                    "2023-06": 0,
+                    "2023-07": 0,
+                    "2023-08": 0,
+                    "2023-09": 0,
+                    "2023-10": 0,
+                    "2023-11": 0,
+                    "2023-12": 0
+                },
+                "series": {
+                    "free": {
+                        "2023-01": 1,
+                        "2023-02": 0,
+                        "2023-03": 1,
+                        "2023-04": 0,
+                        "2023-05": 0,
+                        "2023-06": 0,
+                        "2023-07": 0,
+                        "2023-08": 0,
+                        "2023-09": 0,
+                        "2023-10": 0,
+                        "2023-11": 0,
+                        "2023-12": 0
+                    },
+                    "admin": {
+                        "2023-01": 0,
+                        "2023-02": 1,
+                        "2023-03": 1,
+                        "2023-04": 0,
+                        "2023-05": 0,
+                        "2023-06": 0,
+                        "2023-07": 0,
+                        "2023-08": 0,
+                        "2023-09": 0,
+                        "2023-10": 0,
+                        "2023-11": 0,
+                        "2023-12": 0
+                    },
+                    "user": {
+                        "2023-01": 0,
+                        "2023-02": 1,
+                        "2023-03": 3,
+                        "2023-04": 0,
+                        "2023-05": 0,
+                        "2023-06": 0,
+                        "2023-07": 0,
+                        "2023-08": 0,
+                        "2023-09": 0,
+                        "2023-10": 0,
+                        "2023-11": 0,
+                        "2023-12": 0
+                    },
+                    "pro": {
+                        "2023-01": 0,
+                        "2023-02": 0,
+                        "2023-03": 2,
+                        "2023-04": 0,
+                        "2023-05": 0,
+                        "2023-06": 0,
+                        "2023-07": 0,
+                        "2023-08": 0,
+                        "2023-09": 0,
+                        "2023-10": 0,
+                        "2023-11": 0,
+                        "2023-12": 0
+                    }
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-average-monthly-plan-series",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "average",
+                "column": "balance",
+                "range": "365",
+                "unit": "MONTH",
+                "series": "plan",
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "trends": {
+                    "2022-03": 0,
+                    "2022-04": 0,
+                    "2022-05": 0,
+                    "2022-06": 0,
+                    "2022-07": 0,
+                    "2022-08": 0,
+                    "2022-09": 0,
+                    "2022-10": 0,
+                    "2022-11": 60,
+                    "2022-12": 40,
+                    "2023-01": 12.12,
+                    "2023-02": 40,
+                    "2023-03": 59.96
+                },
+                "series": {
+                    "": {
+                        "2022-03": 0,
+                        "2022-04": 0,
+                        "2022-05": 0,
+                        "2022-06": 0,
+                        "2022-07": 0,
+                        "2022-08": 0,
+                        "2022-09": 0,
+                        "2022-10": 0,
+                        "2022-11": 60,
+                        "2022-12": 0,
+                        "2023-01": 12.12,
+                        "2023-02": 75,
+                        "2023-03": 25.13
+                    },
+                    "pro": {
+                        "2022-03": 0,
+                        "2022-04": 0,
+                        "2022-05": 0,
+                        "2022-06": 0,
+                        "2022-07": 0,
+                        "2022-08": 0,
+                        "2022-09": 0,
+                        "2022-10": 0,
+                        "2022-11": 0,
+                        "2022-12": 40,
+                        "2023-01": 0,
+                        "2023-02": 0,
+                        "2023-03": 29.75
+                    },
+                    "basic": {
+                        "2022-03": 0,
+                        "2022-04": 0,
+                        "2022-05": 0,
+                        "2022-06": 0,
+                        "2022-07": 0,
+                        "2022-08": 0,
+                        "2022-09": 0,
+                        "2022-10": 0,
+                        "2022-11": 0,
+                        "2022-12": 0,
+                        "2023-01": 0,
+                        "2023-02": 5,
+                        "2023-03": 103.33
+                    }
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-max-yearly-series-all",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "max",
+                "column": "balance",
+                "unit": "YEAR",
+                "series": "type"
+            },
+            "output": {
+                "trends": {
+                    "2020": 7,
+                    "2021": 1,
+                    "2022": 60,
+                    "2023": 200
+                },
+                "series": {
+                    "free": {
+                        "2020": 7,
+                        "2021": 0,
+                        "2022": 40,
+                        "2023": 12
+                    },
+                    "user": {
+                        "2020": 0,
+                        "2021": 1,
+                        "2022": 60,
+                        "2023": 100
+                    },
+                    "admin": {
+                        "2020": 0,
+                        "2021": 0,
+                        "2022": 33,
+                        "2023": 75
+                    },
+                    "pro": {
+                        "2020": 0,
+                        "2021": 0,
+                        "2022": 0,
+                        "2023": 200
+                    }
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-min-weekly-last-month",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "min",
+                "column": "balance",
+                "range": "LAST_MONTH",
+                "unit": "WEEK",
+                "precision": [
+                    1,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "trends": {
+                    "2023-05": 5,
+                    "2023-06": 0,
+                    "2023-07": 0,
+                    "2023-08": 0,
+                    "2023-09": 75
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-count-daily-presented",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "range": "WTD",
+                "unit": "DAY",
+                "format": true,
+                "name": "Sign-ups",
+                "envelope": true
+            },
+            "output": {
+                "name": "Sign-ups",
+                "description": "",
+                "prefix": "",
+                "suffix": "",
+                "range": {
+                    "current": "WTD",
+                    "available": {
+                        "7": "7 Days",
+                        "14": "14 Days",
+                        "30": "30 Days",
+                        "60": "60 Days",
+                        "90": "90 Days",
+                        "365": "365 Days",
+                        "YESTERDAY": "Yesterday",
+                        "TODAY": "Today",
+                        "WTD": "Week To Date",
+                        "MTD": "Month To Date",
+                        "QTD": "Quarter To Date",
+                        "YTD": "Year To Date",
+                        "THIS_WEEK": "This Week",
+                        "LAST_WEEK": "Last Week",
+                        "THIS_MONTH": "This Month",
+                        "LAST_MONTH": "Last Month",
+                        "THIS_QUARTER": "This Quarter",
+                        "LAST_QUARTER": "Last Quarter",
+                        "THIS_YEAR": "This Year",
+                        "LAST_YEAR": "Last Year",
+                        "CUSTOM": "Custom",
+                        "ALL": "All"
+                    },
+                    "custom": {
+                        "start": null,
+                        "end": null
+                    }
+                },
+                "result": {
+                    "trends": {
+                        "2023-03-06": 1,
+                        "2023-03-07": 1,
+                        "2023-03-08": 1,
+                        "2023-03-09": 1,
+                        "2023-03-10": 2
+                    },
+                    "formatted": {
+                        "2023-03-06": "1.00",
+                        "2023-03-07": "1.00",
+                        "2023-03-08": "1.00",
+                        "2023-03-09": "1.00",
+                        "2023-03-10": "2.00"
+                    }
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "trend-count-daily-new-york-all",
+                "dataset": "base",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "range": "THIS_QUARTER",
+                "unit": "MONTH",
+                "timezone": "America/New_York"
+            },
+            "output": {
+                "trends": {
+                    "2023-01": 2,
+                    "2023-02": 1,
+                    "2023-03": 7
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-count-type",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "count",
+                "group": "type",
+                "envelope": true
+            },
+            "output": {
+                "name": "Pending Partition",
+                "description": "",
+                "prefix": "",
+                "suffix": "",
+                "range": {
+                    "current": "ALL",
+                    "available": {
+                        "7": "7 Days",
+                        "14": "14 Days",
+                        "30": "30 Days",
+                        "60": "60 Days",
+                        "90": "90 Days",
+                        "365": "365 Days",
+                        "YESTERDAY": "Yesterday",
+                        "TODAY": "Today",
+                        "WTD": "Week To Date",
+                        "MTD": "Month To Date",
+                        "QTD": "Quarter To Date",
+                        "YTD": "Year To Date",
+                        "THIS_WEEK": "This Week",
+                        "LAST_WEEK": "Last Week",
+                        "THIS_MONTH": "This Month",
+                        "LAST_MONTH": "Last Month",
+                        "THIS_QUARTER": "This Quarter",
+                        "LAST_QUARTER": "Last Quarter",
+                        "THIS_YEAR": "This Year",
+                        "LAST_YEAR": "Last Year",
+                        "CUSTOM": "Custom",
+                        "ALL": "All"
+                    },
+                    "custom": {
+                        "start": null,
+                        "end": null
+                    }
+                },
+                "result": {
+                    "partitions": {
+                        "user": 6,
+                        "free": 4,
+                        "admin": 3,
+                        "pro": 2
+                    }
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-sum-type",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "sum",
+                "group": "type",
+                "column": "balance",
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "partitions": {
+                    "user": 216.25,
+                    "pro": 210,
+                    "admin": 158.83,
+                    "free": 68.12
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-count-plan",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "count",
+                "group": "plan"
+            },
+            "output": {
+                "partitions": {
+                    "basic": 6,
+                    "": 5,
+                    "pro": 3,
+                    "Other": 1
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-count-type-limit",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "count",
+                "group": "type",
+                "limit": 2
+            },
+            "output": {
+                "partitions": {
+                    "user": 6,
+                    "free": 4,
+                    "Other": 5
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-average-type-limit",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "average",
+                "group": "type",
+                "column": "balance",
+                "limit": 1,
+                "other": "Rest",
+                "precision": [
+                    3,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "partitions": {
+                    "pro": 105,
+                    "Rest": 34.093
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-max-plan-limit",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "max",
+                "group": "plan",
+                "column": "balance",
+                "limit": 2
+            },
+            "output": {
+                "partitions": {
+                    "basic": 200,
+                    "": 75,
+                    "Other": 51
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-min-type-365",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "min",
+                "group": "type",
+                "column": "balance",
+                "range": "365",
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "partitions": {
+                    "admin": 50.5,
+                    "pro": 10,
+                    "free": 9,
+                    "user": 5
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-count-type-labels",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "count",
+                "group": "type",
+                "limit": 2,
+                "labels": true,
+                "format": true,
+                "envelope": true
+            },
+            "output": {
+                "name": "Pending Partition",
+                "description": "",
+                "prefix": "",
+                "suffix": "",
+                "range": {
+                    "current": "ALL",
+                    "available": {
+                        "7": "7 Days",
+                        "14": "14 Days",
+                        "30": "30 Days",
+                        "60": "60 Days",
+                        "90": "90 Days",
+                        "365": "365 Days",
+                        "YESTERDAY": "Yesterday",
+                        "TODAY": "Today",
+                        "WTD": "Week To Date",
+                        "MTD": "Month To Date",
+                        "QTD": "Quarter To Date",
+                        "YTD": "Year To Date",
+                        "THIS_WEEK": "This Week",
+                        "LAST_WEEK": "Last Week",
+                        "THIS_MONTH": "This Month",
+                        "LAST_MONTH": "Last Month",
+                        "THIS_QUARTER": "This Quarter",
+                        "LAST_QUARTER": "Last Quarter",
+                        "THIS_YEAR": "This Year",
+                        "LAST_YEAR": "Last Year",
+                        "CUSTOM": "Custom",
+                        "ALL": "All"
+                    },
+                    "custom": {
+                        "start": null,
+                        "end": null
+                    }
+                },
+                "result": {
+                    "partitions": {
+                        "user": 6,
+                        "free": 4,
+                        "Other": 5
+                    },
+                    "labels": {
+                        "user": "USER",
+                        "free": "FREE",
+                        "Other": "Other"
+                    },
+                    "formatted": {
+                        "user": "6.00",
+                        "free": "4.00",
+                        "Other": "5.00"
+                    }
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-sum-plan-this-month",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "sum",
+                "group": "plan",
+                "column": "balance",
+                "range": "THIS_MONTH",
+                "precision": [
+                    2,
+                    "HalfAwayFromZero"
+                ]
+            },
+            "output": {
+                "partitions": {
+                    "basic": 310,
+                    "pro": 59.5,
+                    "": 50.25
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "partition-count-plan-other-group",
+                "dataset": "base",
+                "type": "partition",
+                "fn": "count",
+                "group": "plan",
+                "limit": 2,
+                "other": "Other",
+                "labels": true
+            },
+            "output": {
+                "partitions": {
+                    "basic": 6,
+                    "": 5,
+                    "Other": 4
+                },
+                "labels": {
+                    "basic": "BASIC",
+                    "": "",
+                    "Other": "Other"
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "autumn-daily-custom",
+                "dataset": "autumn",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "range": "CUSTOM",
+                "custom": [
+                    "2026-10-24 00:00:00",
+                    "2026-10-26 23:59:59"
+                ],
+                "unit": "DAY",
+                "timezone": "Europe/Bratislava"
+            },
+            "output": {
+                "trends": {
+                    "2026-10-24": 1,
+                    "2026-10-25": 4,
+                    "2026-10-26": 1
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "autumn-hourly-custom",
+                "dataset": "autumn",
+                "type": "trend",
+                "fn": "sum",
+                "column": "balance",
+                "range": "CUSTOM",
+                "custom": [
+                    "2026-10-25 01:00:00",
+                    "2026-10-25 04:59:59"
+                ],
+                "unit": "HOUR",
+                "timezone": "Europe/Bratislava"
+            },
+            "output": {
+                "trends": {
+                    "2026-10-25 01:00": 0,
+                    "2026-10-25 02:00": 12,
+                    "2026-10-25 03:00": 0,
+                    "2026-10-25 04:00": 0
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "autumn-daily-all",
+                "dataset": "autumn",
+                "type": "trend",
+                "fn": "sum",
+                "column": "balance",
+                "unit": "DAY",
+                "timezone": "Europe/Bratislava"
+            },
+            "output": {
+                "trends": {
+                    "2026-10-24": 1,
+                    "2026-10-25": 30,
+                    "2026-10-26": 32,
+                    "2026-10-27": 64
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "autumn-series-all",
+                "dataset": "autumn",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "unit": "DAY",
+                "series": "type",
+                "timezone": "Europe/Bratislava"
+            },
+            "output": {
+                "trends": {
+                    "2026-10-24": 1,
+                    "2026-10-25": 4,
+                    "2026-10-26": 1,
+                    "2026-10-27": 1
+                },
+                "series": {
+                    "pro": {
+                        "2026-10-24": 1,
+                        "2026-10-25": 2,
+                        "2026-10-26": 1,
+                        "2026-10-27": 0
+                    },
+                    "free": {
+                        "2026-10-24": 0,
+                        "2026-10-25": 2,
+                        "2026-10-26": 0,
+                        "2026-10-27": 1
+                    }
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "autumn-value-yesterday",
+                "dataset": "autumn",
+                "type": "value",
+                "fn": "sum",
+                "column": "balance",
+                "range": "YESTERDAY",
+                "change": true,
+                "timezone": "Europe/Bratislava"
+            },
+            "output": {
+                "value": 32,
+                "previous": 30,
+                "change": {
+                    "percentage": 7,
+                    "is_increase": true
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "autumn-partition-7",
+                "dataset": "autumn",
+                "type": "partition",
+                "fn": "sum",
+                "group": "plan",
+                "column": "balance",
+                "range": "7",
+                "timezone": "Asia/Kolkata"
+            },
+            "output": {
+                "partitions": {
+                    "b": 84,
+                    "a": 35,
+                    "": 8
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "autumn-hourly-kolkata",
+                "dataset": "autumn",
+                "type": "trend",
+                "fn": "count",
+                "column": "id",
+                "range": "CUSTOM",
+                "custom": [
+                    "2026-10-25 04:00:00",
+                    "2026-10-25 08:00:00"
+                ],
+                "unit": "HOUR",
+                "timezone": "Asia/Kolkata"
+            },
+            "output": {
+                "trends": {
+                    "2026-10-25 04:00": 1,
+                    "2026-10-25 05:00": 0,
+                    "2026-10-25 06:00": 1,
+                    "2026-10-25 07:00": 1,
+                    "2026-10-25 08:00": 0
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "spring-hourly-custom",
+                "dataset": "spring",
+                "type": "trend",
+                "fn": "sum",
+                "column": "balance",
+                "range": "CUSTOM",
+                "custom": [
+                    "2026-03-29 00:00:00",
+                    "2026-03-29 05:59:59"
+                ],
+                "unit": "HOUR",
+                "timezone": "Europe/Bratislava"
+            },
+            "output": {
+                "trends": {
+                    "2026-03-29 00:00": 1,
+                    "2026-03-29 01:00": 2,
+                    "2026-03-29 03:00": 4,
+                    "2026-03-29 04:00": 8,
+                    "2026-03-29 05:00": 0
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "spring-daily-week",
+                "dataset": "spring",
+                "type": "trend",
+                "fn": "sum",
+                "column": "balance",
+                "range": "LAST_WEEK",
+                "unit": "DAY",
+                "timezone": "Europe/Bratislava"
+            },
+            "output": {
+                "trends": {
+                    "2026-03-23": 0,
+                    "2026-03-24": 0,
+                    "2026-03-25": 0,
+                    "2026-03-26": 0,
+                    "2026-03-27": 0,
+                    "2026-03-28": 0,
+                    "2026-03-29": 31
+                }
+            }
+        },
+        {
+            "spec": {
+                "id": "spring-value-today",
+                "dataset": "spring",
+                "type": "value",
+                "fn": "count",
+                "range": "TODAY",
+                "change": true,
+                "timezone": "Europe/Bratislava"
+            },
+            "output": {
+                "value": 1,
+                "previous": 5,
+                "change": {
+                    "percentage": -80,
+                    "is_increase": false
+                }
+            }
+        }
+    ]
+}
