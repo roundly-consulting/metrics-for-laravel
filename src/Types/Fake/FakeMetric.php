@@ -69,7 +69,7 @@ final class FakeMetric extends Metric
 
     /**
      * Take on the presentation of the registered metric this fake replaces — its name,
-     * description, prefix, suffix and formatter — so a dashboard shows it as it would show
+     * description, prefix, suffix, formatter and range — so a dashboard shows it as it would show
      * the real one, and accept that metric's fluent calls.
      */
     public function standingInFor(Metric $metric): self
@@ -80,6 +80,12 @@ final class FakeMetric extends Metric
         $this->description = $metric->description;
         $this->prefix = $metric->prefix;
         $this->suffix = $metric->suffix;
+
+        // The window too, so the envelope's `range` matches the real metric's.
+        $this->range = $metric->range;
+        $this->customRangeStart = $metric->customRangeStart;
+        $this->customRangeEnd = $metric->customRangeEnd;
+        $this->timezoneOverride = $metric->timezoneOverride;
 
         // The formatter is private to Metric.
         $formatter = new ReflectionProperty(Metric::class, 'formatter');

@@ -256,6 +256,21 @@ it('regression: a canned value keeps the registered metric\'s presentation and f
         ->and(Metrics::dashboard(['signups'])->toArray()['signups']['name'])->toBe('Sign-ups');
 });
 
+it('regression: a canned value keeps the registered metric\'s range', function (): void {
+    Metrics::register('signups', fn () => Metrics::value()->count(User::query())
+        ->range('30')
+        ->timezone('Europe/Bratislava'));
+
+    $real = Metrics::get('signups')->toArray()['range'];
+
+    Metrics::fake(['signups' => 42]);
+
+    $canned = Metrics::get('signups');
+
+    expect($canned->toArray()['range'])->toBe($real)
+        ->and($canned->toArray()['range']['current'])->toBe('30');
+});
+
 it('names a canned class-based metric after its class, as the real one is', function (): void {
     Metrics::register('users', Users::class);
 

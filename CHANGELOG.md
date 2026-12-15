@@ -10,6 +10,8 @@ All notable changes to `metrics-for-laravel` are documented in this file. The fo
 
 - Partition groups are ranked largest first with NULL aggregates last on every engine (PostgreSQL
   sorted them first), so a limited partition keeps the right top groups.
+- A canned stand-in from `Metrics::fake()` takes on the registered metric's range, custom bounds
+  and timezone, so its envelope matches the real metric.
 
 ## 2.0.0 - 2026-11-07
 
