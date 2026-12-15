@@ -192,3 +192,28 @@ it('regression: keys a boolean group as 0 and 1, apart from the NULL group', fun
     expect($partitions)->toBe(['' => 2.0, 0 => 1.0, 1 => 1.0])
         ->and($series)->toBe(['' => ['2023-03-10' => 2.0], 0 => ['2023-03-10' => 1.0], 1 => ['2023-03-10' => 1.0]]);
 });
+
+it('regression: ranks a NULL group last on every engine', function (): void {
+    Schema::create('scores', function (Blueprint $table): void {
+        $table->id();
+        $table->string('grp');
+        $table->integer('points')->nullable();
+        $table->timestamps();
+    });
+
+    $model = new class extends Model
+    {
+        protected $table = 'scores';
+    };
+
+    $model->newQuery()->insert([
+        ['grp' => 'a', 'points' => 100, 'created_at' => now()],
+        ['grp' => 'a', 'points' => 50, 'created_at' => now()],
+        ['grp' => 'b', 'points' => null, 'created_at' => now()],
+        ['grp' => 'c', 'points' => 10, 'created_at' => now()],
+    ]);
+
+    $partitions = Metrics::partition()->sum($model->newQuery(), 'grp', 'points')->limit(1)->result()->partitions();
+
+    expect($partitions)->toBe(['a' => 150.0, 'Other' => 10.0]);
+});

@@ -221,7 +221,6 @@ trait ComputesPartition
         }
 
         $groups = [];
-        $merged = false;
 
         foreach ($results->get() as $row) {
             /** @var stdClass $row */
@@ -231,7 +230,6 @@ trait ComputesPartition
             // rather than let the second overwrite the first.
             if (array_key_exists($key, $groups)) {
                 $groups[$key] = $this->mergeGroups($function, $groups[$key], $row);
-                $merged = true;
 
                 continue;
             }
@@ -239,10 +237,15 @@ trait ComputesPartition
             $groups[$key] = $row;
         }
 
-        // A merged group can outgrow the groups ranked above it.
-        if ($merged) {
-            uasort($groups, fn (stdClass $a, stdClass $b): int => (float) $b->aggregate <=> (float) $a->aggregate);
-        }
+        // Ranked here, not only by the SQL: a merged group can outgrow the groups ranked above it,
+        // and PostgreSQL sorts a NULL aggregate first where SQLite and MySQL sort it last. uasort
+        // is stable: largest first, NULL last, the database's order among equals.
+        uasort($groups, static fn (stdClass $a, stdClass $b): int => match (true) {
+            $a->aggregate === null && $b->aggregate === null => 0,
+            $a->aggregate === null => 1,
+            $b->aggregate === null => -1,
+            default => (float) $b->aggregate <=> (float) $a->aggregate,
+        });
 
         return $groups;
     }

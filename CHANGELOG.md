@@ -6,6 +6,11 @@ All notable changes to `metrics-for-laravel` are documented in this file. The fo
 
 ## Unreleased
 
+### Fixed
+
+- Partition groups are ranked largest first with NULL aggregates last on every engine (PostgreSQL
+  sorted them first), so a limited partition keeps the right top groups.
+
 ## 2.0.0 - 2026-11-07
 
 ### Changed
