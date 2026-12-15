@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace RoundlyConsulting\Metrics;
 
+use Carbon\CarbonImmutable;
 use Illuminate\Contracts\Support\Arrayable;
 use Illuminate\Contracts\Support\Responsable;
 use Illuminate\Http\JsonResponse;
@@ -175,7 +176,7 @@ abstract class Metric implements Arrayable, Responsable
         $cacheKey = $this->cachingEnabled() ? $this->resolveCacheKey() : null;
 
         if ($cacheKey === null) {
-            $result = $this->calculate();
+            $result = $this->calculateOnOneClock();
 
             $this->dispatchCalculated($startedAt, fromCache: false);
 
@@ -193,13 +194,28 @@ abstract class Metric implements Arrayable, Responsable
             return $cached;
         }
 
-        $result = $this->calculate();
+        $result = $this->calculateOnOneClock();
 
         $repository->put($cacheKey, ResultCache::envelope($result, $generation), $this->resolveCacheTtl());
 
         $this->dispatchCalculated($startedAt, fromCache: false);
 
         return $result;
+    }
+
+    /**
+     * Calculates with the clock read once: every range the calculation resolves (the filter,
+     * the buckets, the comparison and the gap-filled axis) agrees on "now".
+     */
+    private function calculateOnOneClock(): Result
+    {
+        $this->pinnedNow = CarbonImmutable::now();
+
+        try {
+            return $this->calculate();
+        } finally {
+            $this->pinnedNow = null;
+        }
     }
 
     private function dispatchCalculated(int|float $startedAt, bool $fromCache): void

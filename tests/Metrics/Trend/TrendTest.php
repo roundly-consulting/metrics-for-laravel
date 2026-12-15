@@ -2,8 +2,10 @@
 
 declare(strict_types=1);
 
+use Carbon\CarbonImmutable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 use RoundlyConsulting\Metrics\Exceptions\InvalidRangeException;
 use RoundlyConsulting\Metrics\Exceptions\MissingTrendQueryExpressionException;
@@ -304,3 +306,23 @@ it('regression: buckets a date column whose name needs quoting', function (strin
     'storage clock' => [null],
     'reporting clock' => ['Europe/Bratislava'],
 ])->with(['ALL', '7']);
+
+it('regression: one calculation reads the clock once', function (): void {
+    createUsersForMetricsTesting([['balance' => 1, 'type' => 'user', 'created_at' => '2023-03-10 11:00:00']]);
+
+    // 23:59:59 in Bratislava, and every query moves the clock a second on, as a slow
+    // database would: the filter, the buckets and the axis must still agree on one day.
+    $clock = CarbonImmutable::parse('2023-03-10 22:59:59', 'UTC');
+    Carbon\Carbon::setTestNow(function () use (&$clock) {
+        return $clock;
+    });
+    DB::listen(function () use (&$clock): void {
+        $clock = $clock->addSecond();
+    });
+
+    $trends = Metrics::trend()->count(User::query(), 'id')->hourly()->range('TODAY')
+        ->timezone('Europe/Bratislava')->result()->trends();
+
+    expect($trends)->toHaveCount(24)
+        ->and($trends['2023-03-10 12:00'] ?? null)->toBe(1.0);
+});

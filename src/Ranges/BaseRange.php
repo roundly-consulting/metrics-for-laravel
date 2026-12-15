@@ -18,6 +18,11 @@ abstract class BaseRange implements Range
 
     protected ?string $timezone = null;
 
+    /**
+     * The moment "now" means, when a calculation pinned one.
+     */
+    protected ?CarbonImmutable $at = null;
+
     public function previous(): Range
     {
         $instance = clone $this;
@@ -38,6 +43,18 @@ abstract class BaseRange implements Range
     }
 
     /**
+     * Resolve this range against `$now` instead of reading the clock on every call, so one
+     * calculation's filter, buckets and axis agree on the window. `null` reads the clock.
+     */
+    public function at(?CarbonImmutable $now): static
+    {
+        $instance = clone $this;
+        $instance->at = $now;
+
+        return $instance;
+    }
+
+    /**
      * The zone this range is resolved in.
      */
     protected function timezoneName(): string
@@ -50,6 +67,6 @@ abstract class BaseRange implements Range
      */
     protected function now(): CarbonImmutable
     {
-        return CarbonImmutable::now($this->timezoneName());
+        return $this->at?->setTimezone($this->timezoneName()) ?? CarbonImmutable::now($this->timezoneName());
     }
 }

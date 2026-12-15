@@ -73,8 +73,8 @@ trait AggregatesValues
             throw InvalidRangeException::for($this->compareTo);
         }
 
-        return $period->toRange($this->compareToStart, $this->compareToEnd)
-            ->usingTimezone($this->timezoneOverride);
+        return $this->pinned($period->toRange($this->compareToStart, $this->compareToEnd)
+            ->usingTimezone($this->timezoneOverride));
     }
 
     /**

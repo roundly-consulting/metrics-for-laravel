@@ -12,6 +12,8 @@ All notable changes to `metrics-for-laravel` are documented in this file. The fo
   sorted them first), so a limited partition keeps the right top groups.
 - A canned stand-in from `Metrics::fake()` takes on the registered metric's range, custom bounds
   and timezone, so its envelope matches the real metric.
+- A calculation reads the clock once: its filter, buckets, comparison and gap-filled axis agree on
+  the window even when a bucket boundary passes while it runs.
 
 ## 2.0.0 - 2026-11-07
 
